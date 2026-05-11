@@ -1,0 +1,35 @@
+name: avc_app
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.5
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  intl: ^0.18.1
+  pdf: ^3.10.4
+  printing: ^5.12.0
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+pdf: ^3.10.4
+printing: ^5.12.0
+path_provider: ^2.1.2
+share_plus: ^7.2.1
